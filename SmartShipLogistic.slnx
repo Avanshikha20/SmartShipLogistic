@@ -1,0 +1,30 @@
+<Solution>
+  <Folder Name="/Gateway/">
+    <Project Path="APIGateway/APIGateway.csproj" Id="5172eeb1-984f-4396-864f-ed0935ff0bb8" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/AdminService/">
+    <Project Path="AdminService.API/AdminService.API.csproj" />
+    <Project Path="AdminService.Application/AdminService.Application.csproj" />
+    <Project Path="AdminService.Domain/AdminService.Domain.csproj" />
+    <Project Path="AdminService.Infrastructure/AdminService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/AuthService/">
+    <Project Path="AuthService.API/AuthService.API.csproj" Id="bafe90e5-4c2f-4ea2-9799-654bae79bcd5" />
+    <Project Path="AuthService.Application/AuthService.Application.csproj" />
+    <Project Path="AuthService.Domain/AuthService.Domain.csproj" />
+    <Project Path="AuthService.Infrastructure/AuthService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/ShipmentService/">
+    <Project Path="ShipmentService.API/ShipmentService.API.csproj" />
+    <Project Path="ShipmentService.Application/ShipmentService.Application.csproj" />
+    <Project Path="ShipmentService.Domain/ShipmentService.Domain.csproj" />
+    <Project Path="ShipmentService.Infrastructure/ShipmentService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/TrackingService/">
+    <Project Path="TrackingService.API/TrackingService.API.csproj" />
+    <Project Path="TrackingService.Application/TrackingService.Application.csproj" />
+    <Project Path="TrackingService.Domain/TrackingService.Domain.csproj" />
+    <Project Path="TrackingService.Infrastructure/TrackingService.Infrastructure.csproj" />
+  </Folder>
+</Solution>

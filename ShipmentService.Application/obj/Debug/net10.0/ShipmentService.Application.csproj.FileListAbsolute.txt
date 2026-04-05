@@ -1,0 +1,15 @@
+D:\SmartShipLogistic\ShipmentService.Application\bin\Debug\net10.0\ShipmentService.Application.deps.json
+D:\SmartShipLogistic\ShipmentService.Application\bin\Debug\net10.0\ShipmentService.Application.dll
+D:\SmartShipLogistic\ShipmentService.Application\bin\Debug\net10.0\ShipmentService.Application.pdb
+D:\SmartShipLogistic\ShipmentService.Application\bin\Debug\net10.0\ShipmentService.Domain.dll
+D:\SmartShipLogistic\ShipmentService.Application\bin\Debug\net10.0\ShipmentService.Domain.pdb
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.csproj.AssemblyReference.cache
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.AssemblyInfoInputs.cache
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.AssemblyInfo.cs
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.csproj.CoreCompileInputs.cache
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\Shipment.3511BE80.Up2Date
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.dll
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\refint\ShipmentService.Application.dll
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.pdb
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ref\ShipmentService.Application.dll

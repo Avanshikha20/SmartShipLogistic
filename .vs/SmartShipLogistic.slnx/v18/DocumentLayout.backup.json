@@ -1,0 +1,260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SmartShipLogistic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|d:\\smartshiplogistic\\apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|solutionrelative:apigateway\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|d:\\smartshiplogistic\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|d:\\smartshiplogistic\\apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5172EEB1-984F-4396-864F-ED0935FF0BB8}|APIGateway\\APIGateway.csproj|solutionrelative:apigateway\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD8072-BE54-ED2E-923C-7F2F9A3293E2}|AdminService.API\\AdminService.API.csproj|d:\\smartshiplogistic\\adminservice.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8FD8072-BE54-ED2E-923C-7F2F9A3293E2}|AdminService.API\\AdminService.API.csproj|solutionrelative:adminservice.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9EE1081-281F-45C3-5DCF-A91D2525DBD6}|AdminService.Infrastructure\\AdminService.Infrastructure.csproj|d:\\smartshiplogistic\\adminservice.infrastructure\\services\\adminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9EE1081-281F-45C3-5DCF-A91D2525DBD6}|AdminService.Infrastructure\\AdminService.Infrastructure.csproj|solutionrelative:adminservice.infrastructure\\services\\adminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FA8A6807-1130-BDE5-74A1-1BB4544506F0}|AdminService.Application\\AdminService.Application.csproj|d:\\smartshiplogistic\\adminservice.application\\interface\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA8A6807-1130-BDE5-74A1-1BB4544506F0}|AdminService.Application\\AdminService.Application.csproj|solutionrelative:adminservice.application\\interface\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C51886E-5A3B-D4B1-F4BC-4FAC90161CD8}|AdminService.Domain\\AdminService.Domain.csproj|d:\\smartshiplogistic\\adminservice.domain\\entities\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C51886E-5A3B-D4B1-F4BC-4FAC90161CD8}|AdminService.Domain\\AdminService.Domain.csproj|solutionrelative:adminservice.domain\\entities\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8FD8072-BE54-ED2E-923C-7F2F9A3293E2}|AdminService.API\\AdminService.API.csproj|d:\\smartshiplogistic\\adminservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8FD8072-BE54-ED2E-923C-7F2F9A3293E2}|AdminService.API\\AdminService.API.csproj|solutionrelative:adminservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|d:\\smartshiplogistic\\trackingservice.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|solutionrelative:trackingservice.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|d:\\smartshiplogistic\\trackingservice.infrastructure\\services\\trackingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|solutionrelative:trackingservice.infrastructure\\services\\trackingservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3ECE5067-E413-AFE7-6CF4-669E7378DC7B}|TrackingService.Domain\\TrackingService.Domain.csproj|d:\\smartshiplogistic\\trackingservice.domain\\entities\\trackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3ECE5067-E413-AFE7-6CF4-669E7378DC7B}|TrackingService.Domain\\TrackingService.Domain.csproj|solutionrelative:trackingservice.domain\\entities\\trackingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9471E0B0-3D19-0FD0-673A-98CF0B0DEA1E}|ShipmentService.Infrastructure\\ShipmentService.Infrastructure.csproj|d:\\smartshiplogistic\\shipmentservice.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9471E0B0-3D19-0FD0-673A-98CF0B0DEA1E}|ShipmentService.Infrastructure\\ShipmentService.Infrastructure.csproj|solutionrelative:shipmentservice.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8E1D7C8-9F96-CA1B-EA55-406CEDDE6EA9}|AuthService.Application\\AuthService.Application.csproj|d:\\smartshiplogistic\\authservice.application\\dtos\\refreshrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8E1D7C8-9F96-CA1B-EA55-406CEDDE6EA9}|AuthService.Application\\AuthService.Application.csproj|solutionrelative:authservice.application\\dtos\\refreshrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|d:\\smartshiplogistic\\trackingservice.infrastructure\\migrations\\20260405122027_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3F15528-D37B-FFC2-7681-94B24CFE2AA2}|TrackingService.Infrastructure\\TrackingService.Infrastructure.csproj|solutionrelative:trackingservice.infrastructure\\migrations\\20260405122027_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 346,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "TrackingService.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "TrackingService.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T10:09:04.453Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\APIGateway\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "APIGateway\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\SmartShipLogistic\\APIGateway\\Properties\\launchSettings.json",
+              "RelativeToolTip": "APIGateway\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAywBMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T13:07:04.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\APIGateway\\Program.cs",
+              "RelativeDocumentMoniker": "APIGateway\\Program.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\APIGateway\\Program.cs",
+              "RelativeToolTip": "APIGateway\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T13:06:12.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\APIGateway\\ocelot.json",
+              "RelativeDocumentMoniker": "APIGateway\\ocelot.json",
+              "ToolTip": "D:\\SmartShipLogistic\\APIGateway\\ocelot.json",
+              "RelativeToolTip": "APIGateway\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T13:05:49.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AdminService.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AdminService.API\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\AdminService.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AdminService.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:57:18.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminServices.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AdminService.Infrastructure\\Services\\AdminServices.cs",
+              "RelativeDocumentMoniker": "AdminService.Infrastructure\\Services\\AdminServices.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\AdminService.Infrastructure\\Services\\AdminServices.cs",
+              "RelativeToolTip": "AdminService.Infrastructure\\Services\\AdminServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:56:07.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AdminService.Application\\Interface\\IAdminService.cs",
+              "RelativeDocumentMoniker": "AdminService.Application\\Interface\\IAdminService.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\AdminService.Application\\Interface\\IAdminService.cs",
+              "RelativeToolTip": "AdminService.Application\\Interface\\IAdminService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:55:28.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Report.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AdminService.Domain\\Entities\\Report.cs",
+              "RelativeDocumentMoniker": "AdminService.Domain\\Entities\\Report.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\AdminService.Domain\\Entities\\Report.cs",
+              "RelativeToolTip": "AdminService.Domain\\Entities\\Report.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:54:36.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AdminService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "AdminService.API\\appsettings.json",
+              "ToolTip": "D:\\SmartShipLogistic\\AdminService.API\\appsettings.json",
+              "RelativeToolTip": "AdminService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T12:53:47.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrackingServices.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Services\\TrackingServices.cs",
+              "RelativeDocumentMoniker": "TrackingService.Infrastructure\\Services\\TrackingServices.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Services\\TrackingServices.cs",
+              "RelativeToolTip": "TrackingService.Infrastructure\\Services\\TrackingServices.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:23:22.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260405122027_InitialCreate.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Migrations\\20260405122027_InitialCreate.cs",
+              "RelativeDocumentMoniker": "TrackingService.Infrastructure\\Migrations\\20260405122027_InitialCreate.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\TrackingService.Infrastructure\\Migrations\\20260405122027_InitialCreate.cs",
+              "RelativeToolTip": "TrackingService.Infrastructure\\Migrations\\20260405122027_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:20:27.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrackingService.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\TrackingService.Domain\\Entities\\TrackingService.cs",
+              "RelativeDocumentMoniker": "TrackingService.Domain\\Entities\\TrackingService.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\TrackingService.Domain\\Entities\\TrackingService.cs",
+              "RelativeToolTip": "TrackingService.Domain\\Entities\\TrackingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T12:14:36.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\ShipmentService.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ShipmentService.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\ShipmentService.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ShipmentService.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAwwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T11:36:21.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RefreshRequestDto.cs",
+              "DocumentMoniker": "D:\\SmartShipLogistic\\AuthService.Application\\DTOs\\RefreshRequestDto.cs",
+              "RelativeDocumentMoniker": "AuthService.Application\\DTOs\\RefreshRequestDto.cs",
+              "ToolTip": "D:\\SmartShipLogistic\\AuthService.Application\\DTOs\\RefreshRequestDto.cs",
+              "RelativeToolTip": "AuthService.Application\\DTOs\\RefreshRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T08:20:44.916Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

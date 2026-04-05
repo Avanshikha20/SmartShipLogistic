@@ -1,0 +1,2 @@
+D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.build.json
+D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.build.json

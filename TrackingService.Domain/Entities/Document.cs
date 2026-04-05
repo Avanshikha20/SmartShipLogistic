@@ -1,0 +1,13 @@
+﻿namespace TrackingService.Domain.Entities
+{
+    public class Document
+    {
+        public int Id { get; set; }
+
+        public int ShipmentId { get; set; }
+
+        public string FileName { get; set; }
+
+        public string FilePath { get; set; }
+    }
+}
