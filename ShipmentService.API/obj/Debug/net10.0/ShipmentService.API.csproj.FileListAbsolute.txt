@@ -159,10 +159,10 @@ D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.build
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.development.json
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\swae.build.ex.cache
-D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\Shipment.B4E90482.Up2Date
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\ShipmentService.API.dll
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\refint\ShipmentService.API.dll
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\ShipmentService.API.pdb
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\ShipmentService.API.genruntimeconfig.cache
 D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\ref\ShipmentService.API.dll
+D:\SmartShipLogistic\ShipmentService.API\obj\Debug\net10.0\ShipmentService.API.sourcelink.json

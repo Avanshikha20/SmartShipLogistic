@@ -8,7 +8,7 @@ namespace ShipmentService.Application.Interfaces
         Task<string> CreateShipment(CreateShipmentDto request, string userEmail);
 
         Task<Shipment> GetShipmentById(int id);
-
+        Task<List<Shipment>> GetAllShipments();
         Task<List<Shipment>> GetMyShipments(string userEmail);
     }
 }

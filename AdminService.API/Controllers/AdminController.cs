@@ -20,16 +20,19 @@ namespace AdminService.API.Controllers
         [HttpGet("dashboard")]
         public async Task<IActionResult> Dashboard()
         {
-            return Ok(await _adminService.GetDashboard());
+            var token = Request.Headers["Authorization"].FirstOrDefault()?.Replace("Bearer ", "");
+            return Ok(await _adminService.GetDashboard(token));
         }
 
         // ---------------- GET ALL SHIPMENTS ----------------
         [Authorize(Roles = "ADMIN")]
         [HttpGet("shipments")]
-        public IActionResult GetAllShipments()
+        public async Task<IActionResult> GetAllShipments()
         {
+            var token = Request.Headers["Authorization"].FirstOrDefault()?.Replace("Bearer ", "");
             // For now dummy data (can integrate later)
-            return Ok(new { message = "All shipments (admin view)" });
+            //return Ok(new { message = "All shipments (admin view)" });
+            return Ok(await _adminService.GetAll(token));
         }
 
         // ---------------- RESOLVE ----------------

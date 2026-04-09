@@ -17,3 +17,4 @@ D:\SmartShipLogistic\AdminService.Infrastructure\bin\Debug\net10.0\AdminService.
 D:\SmartShipLogistic\AdminService.Infrastructure\obj\Debug\net10.0\AdminService.Infrastructure.csproj.AssemblyReference.cache
 D:\SmartShipLogistic\AdminService.Infrastructure\obj\Debug\net10.0\AdminSer.BD147A19.Up2Date
 D:\SmartShipLogistic\AdminService.Infrastructure\obj\Debug\net10.0\AdminService.Infrastructure.genruntimeconfig.cache
+D:\SmartShipLogistic\AdminService.Infrastructure\obj\Debug\net10.0\AdminService.Infrastructure.sourcelink.json

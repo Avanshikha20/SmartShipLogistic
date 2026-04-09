@@ -160,10 +160,11 @@ D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.build.jso
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.development.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\swae.build.ex.cache
-D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthServ.AA2E8EA6.Up2Date
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.dll
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\refint\AuthService.API.dll
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.pdb
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.genruntimeconfig.cache
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\ref\AuthService.API.dll
+D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.sourcelink.json
+D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

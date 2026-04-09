@@ -17,3 +17,4 @@ D:\SmartShipLogistic\ShipmentService.Infrastructure\obj\Debug\net10.0\refint\Shi
 D:\SmartShipLogistic\ShipmentService.Infrastructure\obj\Debug\net10.0\ShipmentService.Infrastructure.pdb
 D:\SmartShipLogistic\ShipmentService.Infrastructure\obj\Debug\net10.0\ShipmentService.Infrastructure.genruntimeconfig.cache
 D:\SmartShipLogistic\ShipmentService.Infrastructure\obj\Debug\net10.0\ref\ShipmentService.Infrastructure.dll
+D:\SmartShipLogistic\ShipmentService.Infrastructure\obj\Debug\net10.0\ShipmentService.Infrastructure.sourcelink.json

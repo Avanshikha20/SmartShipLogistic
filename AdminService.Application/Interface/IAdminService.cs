@@ -4,7 +4,9 @@ namespace AdminService.Application.Interfaces
 {
     public interface IAdminService
     {
-        Task<object> GetDashboard();
+        Task<object> GetDashboard(string token);
         Task<string> ResolveShipment(int shipmentId);
+        Task<object> GetAll(string token);
+
     }
 }

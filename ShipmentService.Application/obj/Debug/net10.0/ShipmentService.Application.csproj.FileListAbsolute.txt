@@ -13,3 +13,4 @@ D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentServi
 D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\refint\ShipmentService.Application.dll
 D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.pdb
 D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ref\ShipmentService.Application.dll
+D:\SmartShipLogistic\ShipmentService.Application\obj\Debug\net10.0\ShipmentService.Application.sourcelink.json

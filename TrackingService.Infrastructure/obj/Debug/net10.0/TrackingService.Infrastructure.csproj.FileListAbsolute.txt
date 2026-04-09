@@ -17,3 +17,4 @@ D:\SmartShipLogistic\TrackingService.Infrastructure\obj\Debug\net10.0\refint\Tra
 D:\SmartShipLogistic\TrackingService.Infrastructure\obj\Debug\net10.0\TrackingService.Infrastructure.pdb
 D:\SmartShipLogistic\TrackingService.Infrastructure\obj\Debug\net10.0\TrackingService.Infrastructure.genruntimeconfig.cache
 D:\SmartShipLogistic\TrackingService.Infrastructure\obj\Debug\net10.0\ref\TrackingService.Infrastructure.dll
+D:\SmartShipLogistic\TrackingService.Infrastructure\obj\Debug\net10.0\TrackingService.Infrastructure.sourcelink.json

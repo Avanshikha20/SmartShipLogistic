@@ -13,3 +13,4 @@ D:\SmartShipLogistic\AdminService.Application\bin\Debug\net10.0\AdminService.Dom
 D:\SmartShipLogistic\AdminService.Application\bin\Debug\net10.0\AdminService.Domain.pdb
 D:\SmartShipLogistic\AdminService.Application\obj\Debug\net10.0\AdminService.Application.csproj.AssemblyReference.cache
 D:\SmartShipLogistic\AdminService.Application\obj\Debug\net10.0\AdminSer.C08DC27C.Up2Date
+D:\SmartShipLogistic\AdminService.Application\obj\Debug\net10.0\AdminService.Application.sourcelink.json

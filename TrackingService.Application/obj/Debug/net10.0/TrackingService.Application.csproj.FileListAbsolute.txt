@@ -13,3 +13,4 @@ D:\SmartShipLogistic\TrackingService.Application\obj\Debug\net10.0\TrackingServi
 D:\SmartShipLogistic\TrackingService.Application\obj\Debug\net10.0\refint\TrackingService.Application.dll
 D:\SmartShipLogistic\TrackingService.Application\obj\Debug\net10.0\TrackingService.Application.pdb
 D:\SmartShipLogistic\TrackingService.Application\obj\Debug\net10.0\ref\TrackingService.Application.dll
+D:\SmartShipLogistic\TrackingService.Application\obj\Debug\net10.0\TrackingService.Application.sourcelink.json

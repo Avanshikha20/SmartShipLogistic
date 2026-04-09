@@ -1,4 +1,4 @@
-using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.EntityFrameworkCore;
 using AuthService.Domain.Entities;
 
 namespace AuthService.Infrastructure.Data
@@ -11,5 +11,20 @@ namespace AuthService.Infrastructure.Data
         }
 
         public DbSet<User> Users { get; set; }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            // 🔥 SEED ADMIN USER
+            modelBuilder.Entity<User>().HasData(
+                new User
+                {
+                    Id = 1,
+                    Name = "Admin",
+                    Email = "admin@gmail.com",
+                    PasswordHash = "123",   // plain for now
+                    Role = "ADMIN"
+                }
+            );
+        }
     }
 }

@@ -72,5 +72,13 @@ namespace ShipmentService.Infrastructure.Services
                 .Include(s => s.Package)
                 .ToListAsync();
         }
+        public async Task<List<Shipment>> GetAllShipments()
+        {
+            return await _context.Shipments
+                .Include(s => s.SenderAddress)
+                .Include(s => s.ReceiverAddress)
+                .Include(s => s.Package)
+                .ToListAsync();
+        }
     }
 }

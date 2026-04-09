@@ -20,4 +20,9 @@
     <ProjectReference Include="..\AdminService.Domain\AdminService.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Client\" />
+    <Folder Include="DTOs\" />
+  </ItemGroup>
+
 </Project>

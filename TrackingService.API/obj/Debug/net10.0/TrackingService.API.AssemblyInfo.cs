@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrackingService.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0341aff8c7191e97072728795bca7831581909d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrackingService.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrackingService.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

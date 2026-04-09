@@ -18,7 +18,7 @@ namespace ShipmentService.API.Controllers
         }
 
         // ---------------- CREATE ----------------
-        [Authorize]
+        [Authorize(Roles = "CUSTOMER")]
         [HttpPost]
         public async Task<IActionResult> CreateShipment(CreateShipmentDto request)
         {
@@ -43,7 +43,7 @@ namespace ShipmentService.API.Controllers
         }
 
         // ---------------- GET MY SHIPMENTS ----------------
-        [Authorize]
+        [Authorize(Roles = "CUSTOMER")]
         [HttpGet("my")]
         public async Task<IActionResult> GetMyShipments()
         {
@@ -51,6 +51,13 @@ namespace ShipmentService.API.Controllers
 
             var shipments = await _shipmentService.GetMyShipments(userEmail);
 
+            return Ok(shipments);
+        }
+        [Authorize(Roles = "ADMIN")]
+        [HttpGet]
+        public async Task<IActionResult> GetAll()
+        {
+            var shipments = await _shipmentService.GetAllShipments();
             return Ok(shipments);
         }
     }

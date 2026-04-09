@@ -33,10 +33,11 @@ D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\staticwebassets.build.json.cac
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\staticwebassets.development.json
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\swae.build.ex.cache
-D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\APIGateway.csproj.Up2Date
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\APIGateway.dll
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\refint\APIGateway.dll
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\APIGateway.pdb
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\APIGateway.genruntimeconfig.cache
 D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\ref\APIGateway.dll
+D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\APIGateway.sourcelink.json
+D:\SmartShipLogistic\APIGateway\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

@@ -21,7 +21,6 @@ D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\staticwebassets.build.js
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\staticwebassets.development.json
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\swae.build.ex.cache
-D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminService.API.dll
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\refint\AdminService.API.dll
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminService.API.pdb
@@ -166,3 +165,5 @@ D:\SmartShipLogistic\AdminService.API\bin\Debug\net10.0\AdminService.Domain.pdb
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminService.API.csproj.AssemblyReference.cache
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminService.API.MvcApplicationPartsAssemblyInfo.cs
 D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminSer.8790CAC1.Up2Date
+D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\AdminService.API.sourcelink.json
+D:\SmartShipLogistic\AdminService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

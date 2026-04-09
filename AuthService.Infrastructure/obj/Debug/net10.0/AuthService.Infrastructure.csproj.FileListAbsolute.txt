@@ -17,3 +17,4 @@ D:\SmartShipLogistic\AuthService.Infrastructure\obj\Debug\net10.0\refint\AuthSer
 D:\SmartShipLogistic\AuthService.Infrastructure\obj\Debug\net10.0\AuthService.Infrastructure.pdb
 D:\SmartShipLogistic\AuthService.Infrastructure\obj\Debug\net10.0\AuthService.Infrastructure.genruntimeconfig.cache
 D:\SmartShipLogistic\AuthService.Infrastructure\obj\Debug\net10.0\ref\AuthService.Infrastructure.dll
+D:\SmartShipLogistic\AuthService.Infrastructure\obj\Debug\net10.0\AuthService.Infrastructure.sourcelink.json

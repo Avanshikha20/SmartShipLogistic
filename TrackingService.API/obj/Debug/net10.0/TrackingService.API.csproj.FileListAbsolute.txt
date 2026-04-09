@@ -159,10 +159,10 @@ D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\staticwebassets.build
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\staticwebassets.development.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\swae.build.ex.cache
-D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\Tracking.BCC799D5.Up2Date
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.dll
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\refint\TrackingService.API.dll
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.pdb
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.genruntimeconfig.cache
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\ref\TrackingService.API.dll
+D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.sourcelink.json

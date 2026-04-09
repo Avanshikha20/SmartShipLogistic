@@ -17,6 +17,16 @@
   },
   {
     "ContainingType": "ShipmentService.API.Controllers.ShipmentController",
+    "Method": "GetAll",
+    "RelativePath": "api/Shipment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShipmentService.API.Controllers.ShipmentController",
     "Method": "GetById",
     "RelativePath": "api/Shipment/{id}",
     "HttpMethod": "GET",

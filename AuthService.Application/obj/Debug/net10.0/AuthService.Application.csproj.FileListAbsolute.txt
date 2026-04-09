@@ -13,3 +13,4 @@ D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Appli
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\refint\AuthService.Application.dll
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.pdb
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\ref\AuthService.Application.dll
+D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.sourcelink.json
