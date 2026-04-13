@@ -25,9 +25,11 @@ public class ShipmentClient
         return await response.Content.ReadAsStringAsync();
     }
 
-    public async Task ResolveShipment(Guid id, string token)
+    public async Task ResolveShipment(int id, string token)
     {
-        var request = new HttpRequestMessage(HttpMethod.Put, $"/api/shipments/{id}/status");
+        var request = new HttpRequestMessage(HttpMethod.Put, $"/api/shipment/{id}/status");
+        
+        request.Content = new StringContent("\"Resolved\"", System.Text.Encoding.UTF8, "application/json");
 
         request.Headers.Authorization =
             new AuthenticationHeaderValue("Bearer", token.Replace("Bearer ", ""));

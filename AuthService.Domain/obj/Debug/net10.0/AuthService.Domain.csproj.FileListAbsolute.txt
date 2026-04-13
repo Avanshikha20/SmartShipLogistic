@@ -6,8 +6,8 @@ D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.Gen
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.AssemblyInfoInputs.cache
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.AssemblyInfo.cs
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.csproj.CoreCompileInputs.cache
+D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.sourcelink.json
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.dll
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\refint\AuthService.Domain.dll
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.pdb
 D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\ref\AuthService.Domain.dll
-D:\SmartShipLogistic\AuthService.Domain\obj\Debug\net10.0\AuthService.Domain.sourcelink.json

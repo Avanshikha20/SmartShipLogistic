@@ -88,7 +88,10 @@ var app = builder.Build();
 // MIDDLEWARE
 // ----------------------
 app.UseSwagger();
-app.UseSwaggerUI();
+app.UseSwaggerUI(c => 
+{
+    c.EnablePersistAuthorization();
+});
 
 app.UseAuthentication();  // MUST come before Authorization
 app.UseAuthorization();

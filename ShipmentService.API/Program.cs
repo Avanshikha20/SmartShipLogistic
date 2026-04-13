@@ -7,8 +7,38 @@ using ShipmentService.Application.Interfaces;
 using ShipmentService.Infrastructure.Services;
 using ShipmentService.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
+using RabbitMQ.Client;
+using Messaging.Publishers;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// ----------------------
+// RABBITMQ CONFIGURATION
+// ----------------------
+var rabbitMqHost = builder.Configuration["RabbitMQ:Host"] ?? "localhost";
+var rabbitMqUser = builder.Configuration["RabbitMQ:User"] ?? "guest";
+var rabbitMqPassword = builder.Configuration["RabbitMQ:Password"] ?? "guest";
+
+var factory = new ConnectionFactory()
+{
+    HostName = rabbitMqHost,
+    UserName = rabbitMqUser,
+    Password = rabbitMqPassword,
+    DispatchConsumersAsync = true
+};
+
+try
+{
+    var connection = factory.CreateConnection();
+    builder.Services.AddSingleton(connection);
+    
+    builder.Services.AddScoped<Messaging.Publishers.IEventPublisher>(provider => 
+        new Messaging.Publishers.RabbitMQEventPublisher(connection));
+}
+catch (Exception ex)
+{
+    Console.WriteLine($"RabbitMQ is offline, continuing without messaging: {ex.Message}");
+}
 
 // ----------------------
 // CONTROLLERS
@@ -77,7 +107,10 @@ var app = builder.Build();
 // MIDDLEWARE
 // ----------------------
 app.UseSwagger();
-app.UseSwaggerUI();
+app.UseSwaggerUI(c => 
+{
+    c.EnablePersistAuthorization();
+});
 
 app.UseAuthentication();
 app.UseAuthorization();

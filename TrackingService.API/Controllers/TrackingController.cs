@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using TrackingService.Application.Interfaces;
 
@@ -17,34 +17,42 @@ namespace TrackingService.API.Controllers
 
         // ---------------- GET TRACKING ----------------
         [Authorize]
-        [HttpGet("{shipmentId}")]
-        public async Task<IActionResult> GetTracking(int shipmentId)
+        [HttpGet("{trackingNumber}")]
+        public async Task<IActionResult> GetTracking(string trackingNumber)
         {
-            return Ok(await _trackingService.GetTracking(shipmentId));
+            return Ok(await _trackingService.GetTracking(trackingNumber));
         }
 
-        // ---------------- ADD TRACKING ----------------
-        [Authorize]
-        [HttpPost("update")]
-        public async Task<IActionResult> AddTracking(int shipmentId, string status)
-        {
-            return Ok(await _trackingService.AddTrackingEvent(shipmentId, status));
-        }
 
         // ---------------- UPLOAD DOCUMENT ----------------
         [Authorize]
         [HttpPost("document")]
-        public async Task<IActionResult> UploadDocument(int shipmentId, string fileName)
+        public async Task<IActionResult> UploadDocument(string trackingNumber, string fileName)
         {
-            return Ok(await _trackingService.UploadDocument(shipmentId, fileName));
+            return Ok(await _trackingService.UploadDocument(trackingNumber, fileName));
         }
 
         // ---------------- DELIVERY PROOF ----------------
         [Authorize]
-        [HttpGet("{shipmentId}/delivery-proof")]
-        public async Task<IActionResult> GetDeliveryProof(int shipmentId)
+        [HttpGet("{trackingNumber}/delivery-proof")]
+        public async Task<IActionResult> GetDeliveryProof(string trackingNumber)
         {
-            return Ok(await _trackingService.GetDeliveryProof(shipmentId));
+            return Ok(await _trackingService.GetDeliveryProof(trackingNumber));
+        }
+
+        [Authorize(Roles = "ADMIN")]
+        [HttpPost("{trackingNumber}/delivery-proof")]
+        public async Task<IActionResult> UploadDeliveryProof(string trackingNumber, string proofImagePath)
+        {
+            try
+            {
+                var result = await _trackingService.UploadDeliveryProof(trackingNumber, proofImagePath);
+                return Ok(result);
+            }
+            catch (Exception ex)
+            {
+                return BadRequest(new { error = ex.Message });
+            }
         }
     }
 }

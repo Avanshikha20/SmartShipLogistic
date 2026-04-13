@@ -2,14 +2,14 @@
   {
     "ContainingType": "TrackingService.API.Controllers.TrackingController",
     "Method": "GetTracking",
-    "RelativePath": "api/Tracking/{shipmentId}",
+    "RelativePath": "api/Tracking/{trackingNumber}",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "shipmentId",
-        "Type": "System.Int32",
+        "Name": "trackingNumber",
+        "Type": "System.String",
         "IsRequired": true
       }
     ],
@@ -18,15 +18,36 @@
   {
     "ContainingType": "TrackingService.API.Controllers.TrackingController",
     "Method": "GetDeliveryProof",
-    "RelativePath": "api/Tracking/{shipmentId}/delivery-proof",
+    "RelativePath": "api/Tracking/{trackingNumber}/delivery-proof",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "shipmentId",
-        "Type": "System.Int32",
+        "Name": "trackingNumber",
+        "Type": "System.String",
         "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrackingService.API.Controllers.TrackingController",
+    "Method": "UploadDeliveryProof",
+    "RelativePath": "api/Tracking/{trackingNumber}/delivery-proof",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "trackingNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "proofImagePath",
+        "Type": "System.String",
+        "IsRequired": false
       }
     ],
     "ReturnTypes": []
@@ -40,33 +61,12 @@
     "Order": 0,
     "Parameters": [
       {
-        "Name": "shipmentId",
-        "Type": "System.Int32",
+        "Name": "trackingNumber",
+        "Type": "System.String",
         "IsRequired": false
       },
       {
         "Name": "fileName",
-        "Type": "System.String",
-        "IsRequired": false
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "TrackingService.API.Controllers.TrackingController",
-    "Method": "AddTracking",
-    "RelativePath": "api/Tracking/update",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "shipmentId",
-        "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "status",
         "Type": "System.String",
         "IsRequired": false
       }

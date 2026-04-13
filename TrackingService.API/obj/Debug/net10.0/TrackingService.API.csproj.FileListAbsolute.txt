@@ -39,6 +39,7 @@ D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Microsoft.SqlServer.S
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Mono.TextTemplating.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\RabbitMQ.Client.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
@@ -136,12 +137,18 @@ D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\runtimes\win\lib\net9
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Consumers.dll
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Events.dll
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Publishers.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Application.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Domain.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Infrastructure.dll
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Application.pdb
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Domain.pdb
 D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\TrackingService.Infrastructure.pdb
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Consumers.pdb
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Events.pdb
+D:\SmartShipLogistic\TrackingService.API\bin\Debug\net10.0\Messaging.Publishers.pdb
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.csproj.AssemblyReference.cache
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\rpswa.dswa.cache.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.GeneratedMSBuildEditorConfig.editorconfig
@@ -150,6 +157,7 @@ D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.A
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.csproj.CoreCompileInputs.cache
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.MvcApplicationPartsAssemblyInfo.cs
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.MvcApplicationPartsAssemblyInfo.cache
+D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.sourcelink.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\rjimswa.dswa.cache.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -165,4 +173,4 @@ D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\refint\TrackingServic
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.pdb
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.genruntimeconfig.cache
 D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\ref\TrackingService.API.dll
-D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\TrackingService.API.sourcelink.json
+D:\SmartShipLogistic\TrackingService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

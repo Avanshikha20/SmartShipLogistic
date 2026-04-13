@@ -18,12 +18,12 @@
         "DebugTarget": "http"
       },
       {
-        "Path": "TrackingService.API\\TrackingService.API.csproj",
+        "Path": "APIGateway\\APIGateway.csproj",
         "Action": "Start",
         "DebugTarget": "http"
       },
       {
-        "Path": "APIGateway\\APIGateway.csproj",
+        "Path": "TrackingService.API\\TrackingService.API.csproj",
         "Action": "Start",
         "DebugTarget": "http"
       }

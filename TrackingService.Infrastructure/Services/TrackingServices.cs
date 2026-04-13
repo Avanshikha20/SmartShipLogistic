@@ -1,4 +1,4 @@
-﻿using TrackingService.Application.Interfaces;
+using TrackingService.Application.Interfaces;
 using TrackingService.Domain.Entities;
 using TrackingService.Infrastructure.Data;
 using Microsoft.EntityFrameworkCore;
@@ -15,34 +15,51 @@ namespace TrackingService.Infrastructure.Services
         }
 
         // ---------------- TRACKING ----------------
-        public async Task<string> AddTrackingEvent(int shipmentId, string status)
+        public async Task<string> AddTrackingEvent(string trackingNumber, string status)
         {
-            var tracking = new TrackingEvent
+            if (status.Equals("Delivered", StringComparison.OrdinalIgnoreCase))
             {
-                ShipmentId = shipmentId,
-                Status = status
-            };
+                var hasProof = await _context.DeliveryProofs.AnyAsync(d => d.TrackingNumber == trackingNumber);
+                if (!hasProof) throw new Exception("Cannot set status to Delivered without an uploaded Proof of Delivery.");
+            }
 
-            _context.TrackingEvents.Add(tracking);
-            await _context.SaveChangesAsync();
+            await SaveTrackingEventToDb(trackingNumber, status);
 
             return "Tracking Updated";
         }
 
-        public async Task<List<TrackingEvent>> GetTracking(int shipmentId)
+        // Used internally by RabbitMQ consumers — skips publishing to avoid circular chains
+        public async Task<string> AddTrackingEventInternal(string trackingNumber, string status)
+        {
+            await SaveTrackingEventToDb(trackingNumber, status);
+            return "Tracking Updated";
+        }
+
+        private async Task SaveTrackingEventToDb(string trackingNumber, string status)
+        {
+            var tracking = new TrackingEvent
+            {
+                TrackingNumber = trackingNumber,
+                Status = status
+            };
+            _context.TrackingEvents.Add(tracking);
+            await _context.SaveChangesAsync();
+        }
+
+        public async Task<List<TrackingEvent>> GetTracking(string trackingNumber)
         {
             return await _context.TrackingEvents
-                .Where(t => t.ShipmentId == shipmentId)
+                .Where(t => t.TrackingNumber == trackingNumber)
                 .OrderBy(t => t.Timestamp)
                 .ToListAsync();
         }
 
         // ---------------- DOCUMENT ----------------
-        public async Task<string> UploadDocument(int shipmentId, string fileName)
+        public async Task<string> UploadDocument(string trackingNumber, string fileName)
         {
             var doc = new Document
             {
-                ShipmentId = shipmentId,
+                TrackingNumber = trackingNumber,
                 FileName = fileName,
                 FilePath = "/uploads/" + fileName
             };
@@ -54,10 +71,24 @@ namespace TrackingService.Infrastructure.Services
         }
 
         // ---------------- DELIVERY PROOF ----------------
-        public async Task<DeliveryProof> GetDeliveryProof(int shipmentId)
+        public async Task<DeliveryProof> GetDeliveryProof(string trackingNumber)
         {
             return await _context.DeliveryProofs
-                .FirstOrDefaultAsync(d => d.ShipmentId == shipmentId);
+                .FirstOrDefaultAsync(d => d.TrackingNumber == trackingNumber);
+        }
+
+        public async Task<string> UploadDeliveryProof(string trackingNumber, string proofImagePath)
+        {
+            var proof = new DeliveryProof
+            {
+                TrackingNumber = trackingNumber,
+                ProofImagePath = proofImagePath
+            };
+            _context.DeliveryProofs.Add(proof);
+            await _context.SaveChangesAsync();
+
+            // Enforce Delivered state immediately
+            return await AddTrackingEvent(trackingNumber, "Delivered");
         }
     }
 }

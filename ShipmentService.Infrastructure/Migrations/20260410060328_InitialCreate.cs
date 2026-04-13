@@ -49,6 +49,7 @@ namespace ShipmentService.Infrastructure.Migrations
                         .Annotation("SqlServer:Identity", "1, 1"),
                     UserEmail = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     Status = table.Column<string>(type: "nvarchar(max)", nullable: false),
+                    TrackingNumber = table.Column<string>(type: "nvarchar(max)", nullable: false),
                     CreatedDate = table.Column<DateTime>(type: "datetime2", nullable: false),
                     SenderAddressId = table.Column<int>(type: "int", nullable: false),
                     ReceiverAddressId = table.Column<int>(type: "int", nullable: false),

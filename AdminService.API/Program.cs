@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using AdminService.Application.Interfaces;
@@ -64,7 +64,10 @@ builder.Services.AddHttpClient<AdminService.Infrastructure.Client.ShipmentClient
 var app = builder.Build();
 
 app.UseSwagger();
-app.UseSwaggerUI();
+app.UseSwaggerUI(c => 
+{
+    c.EnablePersistAuthorization();
+});
 
 app.UseAuthentication();
 app.UseAuthorization();

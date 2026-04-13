@@ -27,4 +27,9 @@
     <Project Path="TrackingService.Domain/TrackingService.Domain.csproj" />
     <Project Path="TrackingService.Infrastructure/TrackingService.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/Messaging/">
+    <Project Path="Messaging.Events/Messaging.Events.csproj" />
+    <Project Path="Messaging.Publishers/Messaging.Publishers.csproj" />
+    <Project Path="Messaging.Consumers/Messaging.Consumers.csproj" />
+  </Folder>
 </Solution>

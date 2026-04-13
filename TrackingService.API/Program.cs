@@ -5,8 +5,42 @@ using System.Text;
 using TrackingService.Application.Interfaces;
 using TrackingService.Infrastructure.Data;
 using TrackingService.Infrastructure.Services;
+using RabbitMQ.Client;
+using Messaging.Consumers;
 
 var builder = WebApplication.CreateBuilder(args);
+
+// ----------------------
+// RABBITMQ CONFIGURATION
+// ----------------------
+var rabbitMqHost = builder.Configuration["RabbitMQ:Host"] ?? "localhost";
+var rabbitMqUser = builder.Configuration["RabbitMQ:User"] ?? "guest";
+var rabbitMqPassword = builder.Configuration["RabbitMQ:Password"] ?? "guest";
+
+var factory = new ConnectionFactory()
+{
+    HostName = rabbitMqHost,
+    UserName = rabbitMqUser,
+    Password = rabbitMqPassword,
+    DispatchConsumersAsync = true
+};
+
+try
+{
+    var connection = factory.CreateConnection();
+    builder.Services.AddSingleton(connection);
+    
+    // Consumers must be singletons when injected into BackgroundServices
+    builder.Services.AddSingleton<Messaging.Consumers.IEventConsumer>(provider => 
+        new Messaging.Consumers.RabbitMQEventConsumer(connection));
+
+    // Register hosted service for listening to events
+    builder.Services.AddHostedService<ShipmentEventHostedService>();
+}
+catch (Exception ex)
+{
+    Console.WriteLine($"RabbitMQ is offline, continuing without messaging: {ex.Message}");
+}
 
 // Controllers
 builder.Services.AddControllers();
@@ -67,7 +101,10 @@ builder.Services.AddSwaggerGen(options =>
 var app = builder.Build();
 
 app.UseSwagger();
-app.UseSwaggerUI();
+app.UseSwaggerUI(c => 
+{
+    c.EnablePersistAuthorization();
+});
 
 app.UseAuthentication();
 app.UseAuthorization();

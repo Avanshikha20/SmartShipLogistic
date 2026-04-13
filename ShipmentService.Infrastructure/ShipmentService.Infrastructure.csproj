@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -13,11 +13,16 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.0" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\ShipmentService.Application\ShipmentService.Application.csproj" />
     <ProjectReference Include="..\ShipmentService.Domain\ShipmentService.Domain.csproj" />
+    <ProjectReference Include="..\Messaging.Publishers\Messaging.Publishers.csproj" />
+    <ProjectReference Include="..\Messaging.Consumers\Messaging.Consumers.csproj" />
+    <ProjectReference Include="..\Messaging.Events\Messaging.Events.csproj" />
   </ItemGroup>
 
 </Project>

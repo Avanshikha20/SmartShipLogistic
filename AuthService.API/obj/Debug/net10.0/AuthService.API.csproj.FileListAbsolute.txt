@@ -151,6 +151,7 @@ D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.AssemblyI
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.csproj.CoreCompileInputs.cache
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.MvcApplicationPartsAssemblyInfo.cs
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.MvcApplicationPartsAssemblyInfo.cache
+D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.sourcelink.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\rjimswa.dswa.cache.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -166,5 +167,4 @@ D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\refint\AuthService.API.dl
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.pdb
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.genruntimeconfig.cache
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\ref\AuthService.API.dll
-D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\AuthService.API.sourcelink.json
 D:\SmartShipLogistic\AuthService.API\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

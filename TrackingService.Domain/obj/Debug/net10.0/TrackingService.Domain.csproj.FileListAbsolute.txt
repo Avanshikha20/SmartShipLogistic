@@ -5,8 +5,8 @@ D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Do
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.AssemblyInfoInputs.cache
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.AssemblyInfo.cs
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.csproj.CoreCompileInputs.cache
+D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.sourcelink.json
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.dll
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\refint\TrackingService.Domain.dll
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.pdb
 D:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\ref\TrackingService.Domain.dll
-d:\SmartShipLogistic\TrackingService.Domain\obj\Debug\net10.0\TrackingService.Domain.sourcelink.json

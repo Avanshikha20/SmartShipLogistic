@@ -5,8 +5,8 @@ D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Do
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.AssemblyInfoInputs.cache
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.AssemblyInfo.cs
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.csproj.CoreCompileInputs.cache
+D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.sourcelink.json
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.dll
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\refint\ShipmentService.Domain.dll
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.pdb
 D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ref\ShipmentService.Domain.dll
-D:\SmartShipLogistic\ShipmentService.Domain\obj\Debug\net10.0\ShipmentService.Domain.sourcelink.json

@@ -1,4 +1,4 @@
-﻿using AdminService.Application.Interfaces;
+using AdminService.Application.Interfaces;
 using AdminService.Infrastructure.Client;
 using System.Text.Json; 
 using System.Net.Http.Json;
@@ -54,9 +54,51 @@ namespace AdminService.Infrastructure.Services
         }
 
         // ---------------- RESOLVE ----------------
-        public Task<string> ResolveShipment(int shipmentId)
+        public async Task<string> ResolveShipment(int shipmentId, string token)
         {
-            return Task.FromResult($"Shipment {shipmentId} resolved via Admin");
+            await _shipmentClient.ResolveShipment(shipmentId, token);
+            return $"Shipment {shipmentId} resolved via Admin";
+        }
+
+        // ---------------- REPORTS ----------------
+        public async Task<dynamic> GetReports(string token)
+        {
+            var json = await _shipmentClient.GetAllShipments(token);
+
+            // ShipmentService returns a direct array, not wrapped in an object
+            var shipments = JsonSerializer.Deserialize<List<AdminService.Infrastructure.DTOs.ShipmentResponseDto>>(json,
+                new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                }) ?? new List<AdminService.Infrastructure.DTOs.ShipmentResponseDto>();
+
+            var delivered = shipments.Count(s => s.Status == "DELIVERED");
+            var failed = shipments.Count(s => s.Status == "FAILED" || s.Status == "CANCELLED");
+            var inTransit = shipments.Count(s => s.Status == "IN_TRANSIT" || s.Status == "OUT_FOR_DELIVERY");
+            var total = shipments.Count;
+
+            var deliveredPercentage = total > 0 ? Math.Round((decimal)delivered / total * 100, 2) : 0;
+
+            // Generate trends
+            var trends = new List<string>();
+            if (deliveredPercentage >= 80)
+                trends.Add("Excellent delivery rate");
+            if (failed > total * 0.1m)
+                trends.Add("High failure rate detected");
+            if (inTransit > delivered)
+                trends.Add("More shipments in transit than delivered");
+
+            var reportsDto = new AdminService.Infrastructure.DTOs.ReportsDto
+            {
+                TotalShipments = total,
+                DeliveredShipments = delivered,
+                FailedShipments = failed,
+                InTransitShipments = inTransit,
+                DeliveredPercentage = deliveredPercentage,
+                Trends = trends
+            };
+
+            return reportsDto;
         }
     }
 }

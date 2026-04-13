@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using AdminService.Application.Interfaces;
 
@@ -40,20 +40,17 @@ namespace AdminService.API.Controllers
         [HttpPut("shipments/{id}/resolve")]
         public async Task<IActionResult> Resolve(int id)
         {
-            return Ok(await _adminService.ResolveShipment(id));
+            var token = Request.Headers["Authorization"].FirstOrDefault()?.Replace("Bearer ", "");
+            return Ok(await _adminService.ResolveShipment(id, token));
         }
 
         // ---------------- REPORTS ----------------
         [Authorize(Roles = "ADMIN")]
         [HttpGet("reports")]
-        public IActionResult Reports()
+        public async Task<IActionResult> Reports()
         {
-            return Ok(new
-            {
-                TotalShipments = 100,
-                Delivered = 60,
-                Pending = 40
-            });
+            var token = Request.Headers["Authorization"].FirstOrDefault()?.Replace("Bearer ", "");
+            return Ok(await _adminService.GetReports(token));
         }
     }
 }

@@ -8,9 +8,9 @@ D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Appli
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.AssemblyInfoInputs.cache
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.AssemblyInfo.cs
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.csproj.CoreCompileInputs.cache
+D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.sourcelink.json
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthServ.67992DEE.Up2Date
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.dll
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\refint\AuthService.Application.dll
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.pdb
 D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\ref\AuthService.Application.dll
-D:\SmartShipLogistic\AuthService.Application\obj\Debug\net10.0\AuthService.Application.sourcelink.json

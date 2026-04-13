@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authorization;
 using ShipmentService.Application.DTOs;
 using ShipmentService.Application.Interfaces;
@@ -39,6 +39,15 @@ namespace ShipmentService.API.Controllers
             if (shipment == null)
                 return NotFound();
 
+            var userEmail = User.FindFirst(ClaimTypes.Name)?.Value;
+            var userRole = User.FindFirst(ClaimTypes.Role)?.Value;
+
+            // Security Fix: Prevent IDOR. Customers can only view their own shipments
+            if (userRole != "ADMIN" && shipment.UserEmail != userEmail)
+            {
+                return Forbid("You are not authorized to view this shipment.");
+            }
+
             return Ok(shipment);
         }
 
@@ -59,6 +68,25 @@ namespace ShipmentService.API.Controllers
         {
             var shipments = await _shipmentService.GetAllShipments();
             return Ok(shipments);
+        }
+
+        // ---------------- UPDATE STATUS ----------------
+        [Authorize(Roles = "ADMIN")]
+        [HttpPut("{id}/status")]
+        public async Task<IActionResult> UpdateStatus(int id, [FromBody] string status)
+        {
+            try
+            {
+                var updatedShipment = await _shipmentService.UpdateShipmentStatus(id, status);
+                if (updatedShipment == null)
+                    return NotFound($"Shipment with ID {id} not found.");
+
+                return Ok(updatedShipment);
+            }
+            catch (ArgumentException ex)
+            {
+                return BadRequest(new { error = ex.Message });
+            }
         }
     }
 }

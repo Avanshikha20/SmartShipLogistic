@@ -5,46 +5,16 @@
     "version": "1.0"
   },
   "paths": {
-    "/api/Tracking/{shipmentId}": {
+    "/api/Tracking/{trackingNumber}": {
       "get": {
         "tags": [
           "Tracking"
         ],
         "parameters": [
           {
-            "name": "shipmentId",
+            "name": "trackingNumber",
             "in": "path",
             "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/Tracking/update": {
-      "post": {
-        "tags": [
-          "Tracking"
-        ],
-        "parameters": [
-          {
-            "name": "shipmentId",
-            "in": "query",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
-            "name": "status",
-            "in": "query",
             "schema": {
               "type": "string"
             }
@@ -64,11 +34,10 @@
         ],
         "parameters": [
           {
-            "name": "shipmentId",
+            "name": "trackingNumber",
             "in": "query",
             "schema": {
-              "type": "integer",
-              "format": "int32"
+              "type": "string"
             }
           },
           {
@@ -86,19 +55,45 @@
         }
       }
     },
-    "/api/Tracking/{shipmentId}/delivery-proof": {
+    "/api/Tracking/{trackingNumber}/delivery-proof": {
       "get": {
         "tags": [
           "Tracking"
         ],
         "parameters": [
           {
-            "name": "shipmentId",
+            "name": "trackingNumber",
             "in": "path",
             "required": true,
             "schema": {
-              "type": "integer",
-              "format": "int32"
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Tracking"
+        ],
+        "parameters": [
+          {
+            "name": "trackingNumber",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "proofImagePath",
+            "in": "query",
+            "schema": {
+              "type": "string"
             }
           }
         ],

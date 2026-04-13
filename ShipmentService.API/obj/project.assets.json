@@ -840,6 +840,19 @@
           }
         }
       },
+      "RabbitMQ.Client/6.8.1": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/RabbitMQ.Client.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/netstandard2.0/RabbitMQ.Client.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Swashbuckle.AspNetCore/8.0.0": {
         "type": "package",
         "dependencies": {
@@ -1138,6 +1151,44 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "Messaging.Consumers/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Messaging.Events": "1.0.0",
+          "RabbitMQ.Client": "6.8.1"
+        },
+        "compile": {
+          "bin/placeholder/Messaging.Consumers.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Messaging.Consumers.dll": {}
+        }
+      },
+      "Messaging.Events/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Messaging.Events.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Messaging.Events.dll": {}
+        }
+      },
+      "Messaging.Publishers/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Messaging.Events": "1.0.0",
+          "RabbitMQ.Client": "6.8.1"
+        },
+        "compile": {
+          "bin/placeholder/Messaging.Publishers.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Messaging.Publishers.dll": {}
+        }
+      },
       "ShipmentService.Application/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
@@ -1165,8 +1216,12 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v10.0",
         "dependencies": {
+          "Messaging.Consumers": "1.0.0",
+          "Messaging.Events": "1.0.0",
+          "Messaging.Publishers": "1.0.0",
           "Microsoft.EntityFrameworkCore": "10.0.5",
           "Microsoft.EntityFrameworkCore.sqlserver": "10.0.5",
+          "RabbitMQ.Client": "6.8.1",
           "ShipmentService.Application": "1.0.0",
           "ShipmentService.Domain": "1.0.0"
         },
@@ -3129,6 +3184,23 @@
         "packageIcon.png"
       ]
     },
+    "RabbitMQ.Client/6.8.1": {
+      "sha512": "jNsmGgmCNw2S/NzskeN2ijtGywtH4Sk/G6jWUTD5sY9SrC27Xz6BsLIiB8hdsfjeyWCa4j4GvCIGkpE8wrjU1Q==",
+      "type": "package",
+      "path": "rabbitmq.client/6.8.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net462/RabbitMQ.Client.dll",
+        "lib/net462/RabbitMQ.Client.xml",
+        "lib/netstandard2.0/RabbitMQ.Client.dll",
+        "lib/netstandard2.0/RabbitMQ.Client.xml",
+        "rabbitmq.client.6.8.1.nupkg.sha512",
+        "rabbitmq.client.nuspec"
+      ]
+    },
     "Swashbuckle.AspNetCore/8.0.0": {
       "sha512": "K9FzGTxmwfD+7sVf/FTq/TZFHBTXcROgdcg7gLFwKwgvXwaqTtjGVdam27j0kYfgZZyWlOKr+abmtyd2nAd5eA==",
       "type": "package",
@@ -3559,6 +3631,21 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "Messaging.Consumers/1.0.0": {
+      "type": "project",
+      "path": "../Messaging.Consumers/Messaging.Consumers.csproj",
+      "msbuildProject": "../Messaging.Consumers/Messaging.Consumers.csproj"
+    },
+    "Messaging.Events/1.0.0": {
+      "type": "project",
+      "path": "../Messaging.Events/Messaging.Events.csproj",
+      "msbuildProject": "../Messaging.Events/Messaging.Events.csproj"
+    },
+    "Messaging.Publishers/1.0.0": {
+      "type": "project",
+      "path": "../Messaging.Publishers/Messaging.Publishers.csproj",
+      "msbuildProject": "../Messaging.Publishers/Messaging.Publishers.csproj"
+    },
     "ShipmentService.Application/1.0.0": {
       "type": "project",
       "path": "../ShipmentService.Application/ShipmentService.Application.csproj",
@@ -3577,10 +3664,12 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "Messaging.Publishers >= 1.0.0",
       "Microsoft.AspNetCore.Authentication.JwtBearer >= 10.0.5",
       "Microsoft.EntityFrameworkCore >= 10.0.5",
       "Microsoft.EntityFrameworkCore.sqlserver >= 10.0.5",
       "Microsoft.EntityFrameworkCore.tools >= 10.0.5",
+      "RabbitMQ.Client >= 6.8.1",
       "ShipmentService.Application >= 1.0.0",
       "ShipmentService.Domain >= 1.0.0",
       "ShipmentService.Infrastructure >= 1.0.0",
@@ -3620,6 +3709,9 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
+            "D:\\SmartShipLogistic\\Messaging.Publishers\\Messaging.Publishers.csproj": {
+              "projectPath": "D:\\SmartShipLogistic\\Messaging.Publishers\\Messaging.Publishers.csproj"
+            },
             "D:\\SmartShipLogistic\\ShipmentService.Application\\ShipmentService.Application.csproj": {
               "projectPath": "D:\\SmartShipLogistic\\ShipmentService.Application\\ShipmentService.Application.csproj"
             },
@@ -3665,6 +3757,10 @@
             "suppressParent": "All",
             "target": "Package",
             "version": "[10.0.5, )"
+          },
+          "RabbitMQ.Client": {
+            "target": "Package",
+            "version": "[6.8.1, )"
           },
           "Swashbuckle.AspNetCore": {
             "target": "Package",

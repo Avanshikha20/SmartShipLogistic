@@ -15,12 +15,15 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="Swashbuckle.AspNetCore" Version="8.0.0" />
+    <PackageReference Include="RabbitMQ.Client" Version="6.8.1" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\TrackingService.Application\TrackingService.Application.csproj" />
     <ProjectReference Include="..\TrackingService.Domain\TrackingService.Domain.csproj" />
     <ProjectReference Include="..\TrackingService.Infrastructure\TrackingService.Infrastructure.csproj" />
+    <ProjectReference Include="..\Messaging.Consumers\Messaging.Consumers.csproj" />
+    <ProjectReference Include="..\Messaging.Events\Messaging.Events.csproj" />
   </ItemGroup>
 
 </Project>
