@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ShipmentService.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aef0cf9efc822dd7e05f6ddd1fbc70b6fe454a96")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de334ffb686e275b7d1d5a7db87fc8d4c7c7dc71")]
 [assembly: System.Reflection.AssemblyProductAttribute("ShipmentService.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ShipmentService.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

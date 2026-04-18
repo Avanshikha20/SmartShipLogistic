@@ -19,7 +19,8 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 // DEPENDENCY INJECTION
 // ----------------------
 builder.Services.AddScoped<IAuthService, AuthServices>();
-// (or AuthServices if that is your class name)
+builder.Services.AddScoped<IEmailService, EmailService>();
+
 
 
 // ----------------------

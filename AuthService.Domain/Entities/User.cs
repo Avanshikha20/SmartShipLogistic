@@ -1,4 +1,4 @@
-﻿namespace AuthService.Domain.Entities
+namespace AuthService.Domain.Entities
 {
     public class User
     {
@@ -12,9 +12,14 @@
 
         public string Role { get; set; }
 
-        // NEW FIELDS
+        // REFRESH TOKEN FIELDS
         public string? RefreshToken { get; set; }
 
         public DateTime? RefreshTokenExpiryTime { get; set; }
+
+        // OTP 2FA FIELDS
+        public string? OtpCode { get; set; }
+
+        public DateTime? OtpExpiry { get; set; }
     }
 }
