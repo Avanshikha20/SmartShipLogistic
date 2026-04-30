@@ -1,6 +1,0 @@
-@AdminService.API_HostAddress = http://localhost:5201
-
-GET {{AdminService.API_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

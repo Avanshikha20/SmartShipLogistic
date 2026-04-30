@@ -1,0 +1,158 @@
+### Fleet Management API Tests
+
+### Base URLs
+@baseUrl = http://localhost:5007
+@shipmentServiceUrl = http://localhost:5002
+@notificationServiceUrl = http://localhost:5006
+
+### Sample Admin Token (Replace with actual token)
+@adminToken = Bearer your_admin_jwt_token_here
+
+### Sample Customer Token (Replace with actual token)
+@customerToken = Bearer your_customer_jwt_token_here
+
+### Variables
+@driverId = 650e8400-e29b-41d4-a716-446655440001
+@shipmentId = 550e8400-e29b-41d4-a716-446655440000
+@assignmentId = 750e8400-e29b-41d4-a716-446655440002
+
+## ===== DRIVER MANAGEMENT =====
+
+### 1. Create a new driver
+POST {{baseUrl}}/api/driver
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "driverId": "00000000-0000-0000-0000-000000000000",
+  "name": "Rahul Kumar",
+  "phoneNumber": "9876543210",
+  "vehicleNumber": "MH01AB1234",
+  "vehicleType": "Bike",
+  "status": "Available"
+}
+
+### 2. Create another driver
+POST {{baseUrl}}/api/driver
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "driverId": "00000000-0000-0000-0000-000000000000",
+  "name": "Priya Sharma",
+  "phoneNumber": "8765432109",
+  "vehicleNumber": "MH02CD5678",
+  "vehicleType": "Van",
+  "status": "Available"
+}
+
+### 3. Get all drivers
+GET {{baseUrl}}/api/driver
+Authorization: {{adminToken}}
+
+### 4. Get driver by ID
+GET {{baseUrl}}/api/driver/{{driverId}}
+Authorization: {{adminToken}}
+
+### 5. Update driver
+PUT {{baseUrl}}/api/driver/{{driverId}}
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "driverId": "{{driverId}}",
+  "name": "Rahul Kumar Updated",
+  "phoneNumber": "9876543210",
+  "vehicleNumber": "MH01AB1234",
+  "vehicleType": "Bike",
+  "status": "Available"
+}
+
+## ===== DRIVER ASSIGNMENT =====
+
+### 6. Assign driver to shipment
+POST {{baseUrl}}/api/driver/assign
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "shipmentId": "{{shipmentId}}",
+  "driverId": "{{driverId}}"
+}
+
+### 7. Get assigned driver for a shipment (Customer View)
+GET {{baseUrl}}/api/driver/shipment/{{shipmentId}}
+
+### 8. Unassign driver from shipment
+DELETE {{baseUrl}}/api/driver/unassign/{{shipmentId}}
+Authorization: {{adminToken}}
+
+## ===== DRIVER LIFECYCLE =====
+
+### 9. Delete driver
+DELETE {{baseUrl}}/api/driver/{{driverId}}
+Authorization: {{adminToken}}
+
+## ===== WORKFLOW EXAMPLE =====
+
+### Complete workflow: Create → Assign → View → Unassign
+
+### Step 1: Create Driver
+POST {{baseUrl}}/api/driver
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "driverId": "00000000-0000-0000-0000-000000000000",
+  "name": "John Delivery",
+  "phoneNumber": "9999999999",
+  "vehicleNumber": "XX99XX9999",
+  "vehicleType": "Truck",
+  "status": "Available"
+}
+
+### Step 2: Assign to shipment
+POST {{baseUrl}}/api/driver/assign
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "shipmentId": "{{shipmentId}}",
+  "driverId": "{{driverId}}"
+}
+
+### Step 3: Customer views assigned driver
+GET {{baseUrl}}/api/driver/shipment/{{shipmentId}}
+
+### Step 4: Admin unassigns driver
+DELETE {{baseUrl}}/api/driver/unassign/{{shipmentId}}
+Authorization: {{adminToken}}
+
+## ===== NOTIFICATION VERIFICATION =====
+
+### Check notification service received notification
+GET {{notificationServiceUrl}}/notifications/shipment/{{shipmentId}}
+Authorization: {{adminToken}}
+
+## ===== ERROR SCENARIOS =====
+
+### Try to get non-existent driver
+GET {{baseUrl}}/api/driver/00000000-0000-0000-0000-000000000000
+Authorization: {{adminToken}}
+
+### Try to assign non-existent driver
+POST {{baseUrl}}/api/driver/assign
+Authorization: {{adminToken}}
+Content-Type: application/json
+
+{
+  "shipmentId": "{{shipmentId}}",
+  "driverId": "00000000-0000-0000-0000-000000000000"
+}
+
+### Try to get driver without authorization (should fail for protected endpoints)
+GET {{baseUrl}}/api/driver
+
+### Try to delete driver without admin role (should fail)
+DELETE {{baseUrl}}/api/driver/{{driverId}}
+Authorization: {{customerToken}}
